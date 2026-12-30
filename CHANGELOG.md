@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.7](https://github.com/s2-streamstore/ubid/compare/0.1.6...0.1.7) - 2026-12-30
+
+### Other
+
+- run release jobs in the secure environment ([#15](https://github.com/s2-streamstore/ubid/pull/15))
+
 ## [0.1.6](https://github.com/s2-streamstore/ubid/compare/0.1.5...0.1.6) - 2026-11-06
 
 ### Other
